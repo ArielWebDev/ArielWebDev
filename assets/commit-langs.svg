@@ -19,7 +19,7 @@
     <g opacity="0">
       <animate attributeName="opacity" values="0;1" dur="0.5s" begin="0.12s" fill="freeze"/>
       <text x="56" y="117" font-family="'Segoe UI', Inter, system-ui, sans-serif" font-size="14.5" font-weight="600" fill="#e6edf3">Markdown</text>
-      <text x="276" y="117" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#8b949e">198 lines</text>
+      <text x="276" y="117" text-anchor="end" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="12" fill="#8b949e">208 lines</text>
       <rect x="300" y="106" width="480" height="13" rx="6.5" fill="#161b22"/>
       <rect x="300" y="106" width="0" height="13" rx="6.5" fill="#06B6D4">
         <animate attributeName="width" from="0" to="480" dur="1.1s" begin="0.12s"
@@ -28,7 +28,7 @@
       <text x="800" y="117" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="13" font-weight="600" fill="#06B6D4">100.0%</text>
     </g>
 
-    <text x="56" y="130" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#8b949e">27 commits · 198 lines changed · 4 active repos · private included</text>
+    <text x="56" y="130" font-family="'JetBrains Mono', ui-monospace, monospace" font-size="11" fill="#8b949e">29 commits · 208 lines changed · 4 active repos · private included</text>
   </g>
 
   <rect x="0.5" y="0.5" width="999" height="155" rx="16" fill="none" stroke="#30363d" stroke-opacity="0.7"/>
