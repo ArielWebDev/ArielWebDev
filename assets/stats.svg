@@ -34,11 +34,11 @@
 
     
     <g class="rise" style="animation-delay:0.08s">
-      <text x="64" y="118" class="stat-num" fill="#06B6D4">1,313</text>
+      <text x="64" y="118" class="stat-num" fill="#06B6D4">1,316</text>
       <text x="64" y="140" class="stat-label">Contributions (1y)</text>
     </g>
     <g class="rise" style="animation-delay:0.15000000000000002s">
-      <text x="290" y="118" class="stat-num" fill="#8A2BE2">972</text>
+      <text x="290" y="118" class="stat-num" fill="#8A2BE2">975</text>
       <text x="290" y="140" class="stat-label">Commits</text>
     </g>
     <g class="rise" style="animation-delay:0.22000000000000003s">
@@ -65,8 +65,8 @@
       <text x="640" y="96" class="lang-name">JavaScript</text>
       <text x="890" y="96" class="lang-pct" text-anchor="end">40.1%</text>
       <rect x="640" y="104" width="250" height="7" rx="3.5" fill="#21262d"/>
-      <rect x="640" y="104" width="100.33287595902358" height="7" rx="3.5" fill="#f1e05a">
-        <animate attributeName="width" from="0" to="100.33287595902358" dur="1.1s" fill="freeze"
+      <rect x="640" y="104" width="100.31915213257551" height="7" rx="3.5" fill="#f1e05a">
+        <animate attributeName="width" from="0" to="100.31915213257551" dur="1.1s" fill="freeze"
                  calcMode="spline" keySplines="0.2 0.7 0.3 1" begin="0.5s"/>
       </rect>
     </g>
@@ -74,8 +74,8 @@
       <text x="640" y="130" class="lang-name">CSS</text>
       <text x="890" y="130" class="lang-pct" text-anchor="end">21.3%</text>
       <rect x="640" y="138" width="250" height="7" rx="3.5" fill="#21262d"/>
-      <rect x="640" y="138" width="53.23585199759571" height="7" rx="3.5" fill="#663399">
-        <animate attributeName="width" from="0" to="53.23585199759571" dur="1.1s" fill="freeze"
+      <rect x="640" y="138" width="53.22857024087691" height="7" rx="3.5" fill="#663399">
+        <animate attributeName="width" from="0" to="53.22857024087691" dur="1.1s" fill="freeze"
                  calcMode="spline" keySplines="0.2 0.7 0.3 1" begin="0.58s"/>
       </rect>
     </g>
@@ -83,8 +83,8 @@
       <text x="640" y="164" class="lang-name">PHP</text>
       <text x="890" y="164" class="lang-pct" text-anchor="end">10.1%</text>
       <rect x="640" y="172" width="250" height="7" rx="3.5" fill="#21262d"/>
-      <rect x="640" y="172" width="25.28265577513098" height="7" rx="3.5" fill="#4F5D95">
-        <animate attributeName="width" from="0" to="25.28265577513098" dur="1.1s" fill="freeze"
+      <rect x="640" y="172" width="25.27919753896773" height="7" rx="3.5" fill="#4F5D95">
+        <animate attributeName="width" from="0" to="25.27919753896773" dur="1.1s" fill="freeze"
                  calcMode="spline" keySplines="0.2 0.7 0.3 1" begin="0.66s"/>
       </rect>
     </g>
@@ -92,8 +92,8 @@
       <text x="640" y="198" class="lang-name">TypeScript</text>
       <text x="890" y="198" class="lang-pct" text-anchor="end">9.6%</text>
       <rect x="640" y="206" width="250" height="7" rx="3.5" fill="#21262d"/>
-      <rect x="640" y="206" width="23.998075271609054" height="7" rx="3.5" fill="#3178c6">
-        <animate attributeName="width" from="0" to="23.998075271609054" dur="1.1s" fill="freeze"
+      <rect x="640" y="206" width="23.994792744152647" height="7" rx="3.5" fill="#3178c6">
+        <animate attributeName="width" from="0" to="23.994792744152647" dur="1.1s" fill="freeze"
                  calcMode="spline" keySplines="0.2 0.7 0.3 1" begin="0.74s"/>
       </rect>
     </g>
@@ -101,8 +101,8 @@
       <text x="640" y="232" class="lang-name">Python</text>
       <text x="890" y="232" class="lang-pct" text-anchor="end">5.8%</text>
       <rect x="640" y="240" width="250" height="7" rx="3.5" fill="#21262d"/>
-      <rect x="640" y="240" width="14.379212825670514" height="7" rx="3.5" fill="#3572A5">
-        <animate attributeName="width" from="0" to="14.379212825670514" dur="1.1s" fill="freeze"
+      <rect x="640" y="240" width="14.411441731299224" height="7" rx="3.5" fill="#3572A5">
+        <animate attributeName="width" from="0" to="14.411441731299224" dur="1.1s" fill="freeze"
                  calcMode="spline" keySplines="0.2 0.7 0.3 1" begin="0.8200000000000001s"/>
       </rect>
     </g>
@@ -110,13 +110,13 @@
       <text x="640" y="266" class="lang-name">HTML</text>
       <text x="890" y="266" class="lang-pct" text-anchor="end">4.7%</text>
       <rect x="640" y="274" width="250" height="7" rx="3.5" fill="#21262d"/>
-      <rect x="640" y="274" width="11.73962474662713" height="7" rx="3.5" fill="#e34c26">
-        <animate attributeName="width" from="0" to="11.73962474662713" dur="1.1s" fill="freeze"
+      <rect x="640" y="274" width="11.738018966158384" height="7" rx="3.5" fill="#e34c26">
+        <animate attributeName="width" from="0" to="11.738018966158384" dur="1.1s" fill="freeze"
                  calcMode="spline" keySplines="0.2 0.7 0.3 1" begin="0.9s"/>
       </rect>
     </g>
 
-    <text x="64" y="272" class="foot">private repositories included · updated 2026-12-20</text>
+    <text x="64" y="272" class="foot">private repositories included · updated 2026-12-22</text>
   </g>
 
   <rect x="0.5" y="0.5" width="999" height="299" rx="16" fill="none" stroke="#30363d" stroke-opacity="0.7"/>
